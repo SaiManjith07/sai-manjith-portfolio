@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3510 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 50 748.0 Tm
+(SAI MANJITH PARIPELLI) Tj
+/F2 11 Tf
+1 0 0 1 50 726.0 Tm
+(Agentic AI & Data Science Developer) Tj
+/F1 9 Tf
+1 0 0 1 50 711.0 Tm
+(Telangana, India  |  paripellisaimanjith@gmail.com  |  +91 7995397200) Tj
+/F1 9 Tf
+1 0 0 1 50 699.0 Tm
+(LinkedIn: linkedin.com/in/saimanjith-paripelli  |  GitHub: github.com/SaiManjith07) Tj
+/F2 10.5 Tf
+1 0 0 1 50 679.0 Tm
+(PROFILE) Tj
+/F1 9 Tf
+1 0 0 1 50 665.0 Tm
+(Independent Agentic AI and Data Science developer specializing in multi-agent orchestration,) Tj
+/F1 9 Tf
+1 0 0 1 50 653.0 Tm
+(multimodal retrieval, RAG architectures, vision/voice systems, and scalable AI pipelines.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 633.0 Tm
+(EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 50 619.0 Tm
+(AI & Data Pipeline Intern - Microsoft Elevate \(Dec 2025 - Jan 2026\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 607.0 Tm
+(- Built ETL pipelines across healthcare datasets supporting 5+ analytics workflows.) Tj
+/F1 8.8 Tf
+1 0 0 1 50 595.5 Tm
+(- Engineered features across 10+ dataset variants for ML and semantic readiness.) Tj
+/F1 8.8 Tf
+1 0 0 1 50 584.0 Tm
+(- Designed embedding-based semantic analytics layer \(~35% less manual exploration\).) Tj
+/F1 8.8 Tf
+1 0 0 1 50 572.5 Tm
+(- Optimized query execution and batch transforms, cutting latency by 40% across 3+ teams.) Tj
+/F2 9.5 Tf
+1 0 0 1 50 556.5 Tm
+(Python Full Stack Intern - Infosys Springboard, Compario Pro \(Nov 2025 - Jan 2026\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 544.5 Tm
+(- Built Django REST backend with 20+ API endpoints across an 8-table normalized schema.) Tj
+/F1 8.8 Tf
+1 0 0 1 50 533.0 Tm
+(- Integrated OCR + vision pipelines and parallel scraping with caching \(~30% less manual effort\).) Tj
+/F2 10.5 Tf
+1 0 0 1 50 513.0 Tm
+(FEATURED CASE STUDIES) Tj
+/F2 9.2 Tf
+1 0 0 1 50 499.0 Tm
+(VisionSync \(Jan 2026, Cine AI Hackathon - 6th Place\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 487.5 Tm
+(  Agentic screenplay-to-storyboard pipeline; character continuity across 100+ frames \(Gemini Vision, SDXL\).) Tj
+/F2 9.2 Tf
+1 0 0 1 50 473.5 Tm
+(TaxSetu \(Feb 2026, Build For India - KSUM Kerala\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 462.0 Tm
+(  Multi-agent GST compliance & ITC reconciliation with structured JSON outputs and OCR ingestion.) Tj
+/F2 9.2 Tf
+1 0 0 1 50 448.0 Tm
+(Nina \(2025\) - AI Voice Navigation System) Tj
+/F1 8.8 Tf
+1 0 0 1 50 436.5 Tm
+(  TypeScript SDK, FastAPI, Groq Llama 3.1, hybrid fast-path routing, Supabase RLS & SHA-256 keys.) Tj
+/F2 9.2 Tf
+1 0 0 1 50 422.5 Tm
+(PodNotes \(2025\) - Multimodal Knowledge Extraction Platform) Tj
+/F1 8.8 Tf
+1 0 0 1 50 411.0 Tm
+(  Video RAG using Faster-Whisper, LangChain, Google Gemini, FAISS, React, TypeScript & Firebase.) Tj
+/F2 9.2 Tf
+1 0 0 1 50 397.0 Tm
+(AI Semantic Photo Gallery \(2025\) - Multimodal Retrieval System) Tj
+/F1 8.8 Tf
+1 0 0 1 50 385.5 Tm
+(  Indexed 1,000+ images using CLIP, BLIP, EasyOCR & FAISS; async indexing ~40% faster.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 365.5 Tm
+(CERTIFICATIONS, COMPETITIONS & EDUCATION) Tj
+/F1 8.8 Tf
+1 0 0 1 50 351.5 Tm
+(- IBM RAG & Agentic AI Professional Certificate \(IBM / Coursera\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 339.5 Tm
+(- Machine Learning & Deep Learning Specializations \(DeepLearning.AI / Coursera\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 327.5 Tm
+(- Smart India Hackathon \(Internal\) - Winner \(RGUKT Basar, 2025\)) Tj
+/F1 8.8 Tf
+1 0 0 1 50 315.5 Tm
+(- B.Tech CSE, RGUKT Basar \(2023 - 2027\), 2nd Year CGPA: 8.68 | PUC CGPA: 9.18) Tj
+/F1 7.5 Tf
+1 0 0 1 50 291.5 Tm
+(Note: Auto-generated placeholder resume PDF. Replace public/resume.pdf with your final resume PDF.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3957
+%%EOF
